@@ -1,0 +1,15 @@
+{
+  "name": "practical-quiz-1-express-mysql",
+  "version": "1.0.0",
+  "description": "Practical Quiz #1: Express, Node.js, and MySQL CRUD example",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "lint": "echo \"no lint configured\""
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "mysql": "^2.18.1"
+  }
+}
